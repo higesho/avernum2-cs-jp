@@ -253,5 +253,105 @@
 "en": "Amber Key",
 "ja": "琥珀の鍵",
 "keep": true
+},
+{
+"en": "Chief Sharrva",
+"ja": "酋長シャルヴァ",
+"keep": true
+},
+{
+"en": "Crawler Construct",
+"ja": "這い虫の人形",
+"keep": true
+},
+{
+"en": "Drake Yss-Vyass",
+"ja": "竜イス・ヴィアス",
+"keep": true
+},
+{
+"en": "Find Gray Pass.",
+"ja": "灰色の通行証の探索",
+"keep": true
+},
+{
+"en": "Find Kothtar Plans.",
+"ja": "コスタールの設計図の探索",
+"keep": true
+},
+{
+"en": "Giant Construct",
+"ja": "巨人の人形",
+"keep": true
+},
+{
+"en": "Goblin Construct",
+"ja": "ゴブリンの人形",
+"keep": true
+},
+{
+"en": "Hammer Construct",
+"ja": "ハンマーの人形",
+"keep": true
+},
+{
+"en": "Host",
+"ja": "軍勢",
+"keep": true
+},
+{
+"en": "Hostile Construct",
+"ja": "敵対する人形",
+"keep": true
+},
+{
+"en": "Icestorm Construct",
+"ja": "氷嵐の人形",
+"keep": true
+},
+{
+"en": "Nullity Construct",
+"ja": "無効化の人形",
+"keep": true
+},
+{
+"en": "Plate",
+"ja": "皿",
+"keep": true
+},
+{
+"en": "Pylon S",
+"ja": "転送柱",
+"keep": true
+},
+{
+"en": "Red Empire Pass",
+"ja": "帝国の赤い通行証",
+"keep": true
+},
+{
+"en": "Scales",
+"ja": "天秤",
+"keep": true
+},
+{
+"en": "Shield of Succor",
+"ja": "救援の盾",
+"keep": true
+},
+{
+"en": "Terror Construct",
+"ja": "恐怖の人形",
+"keep": true
+},
+{
+"en": "Wispy Construct",
+"ja": "霞の人形",
+"keep": true
+},
+{
+"en": "Good Intelligence",
+"ja": "良質な情報",
+"keep": true
 }
 ]

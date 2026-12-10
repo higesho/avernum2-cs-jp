@@ -3865,7 +3865,7 @@
 },
 {
 "en": "Chief Sharrva",
-"ja": "シャルヴァ族長",
+"ja": "酋長シャルヴァ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -4287,8 +4287,8 @@
 },
 {
 "en": "Host",
-"ja": "ホスト",
-"keep": false,
+"ja": "軍勢",
+"keep": true,
 "cat": "term in text"
 },
 {
@@ -7086,7 +7086,7 @@
 },
 {
 "en": "Crawler Construct",
-"ja": "這い回るゴーレム",
+"ja": "這い虫の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7799,7 +7799,7 @@
 },
 {
 "en": "Drake Yss-Vyass",
-"ja": "ドレイク・ヴィアス",
+"ja": "竜イス・ヴィアス",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -8329,8 +8329,8 @@
 },
 {
 "en": "Find Gray Pass.",
-"ja": "灰色峠探し",
-"keep": false,
+"ja": "灰色の通行証の探索",
+"keep": true,
 "cat": "quest title"
 },
 {
@@ -8341,8 +8341,8 @@
 },
 {
 "en": "Find Kothtar Plans.",
-"ja": "コスタールの計画探し",
-"keep": false,
+"ja": "コスタールの設計図の探索",
+"keep": true,
 "cat": "quest title"
 },
 {
@@ -8898,7 +8898,7 @@
 },
 {
 "en": "Giant Construct",
-"ja": "巨人のゴーレム",
+"ja": "巨人の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9064,7 +9064,7 @@
 },
 {
 "en": "Goblin Construct",
-"ja": "ゴブリン製ゴーレム",
+"ja": "ゴブリンの人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9167,8 +9167,8 @@
 },
 {
 "en": "Good Intelligence",
-"ja": "優れた知力",
-"keep": false,
+"ja": "良質な情報",
+"keep": true,
 "cat": "achievement"
 },
 {
@@ -9300,7 +9300,7 @@
 },
 {
 "en": "Hammer Construct",
-"ja": "ハンマーのゴーレム",
+"ja": "ハンマーの人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9446,7 +9446,7 @@
 },
 {
 "en": "Hostile Construct",
-"ja": "敵対ゴーレム",
+"ja": "敵対する人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9537,7 +9537,7 @@
 },
 {
 "en": "Icestorm Construct",
-"ja": "氷嵐のゴーレム",
+"ja": "氷嵐の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -10817,7 +10817,7 @@
 },
 {
 "en": "Nullity Construct",
-"ja": "無効化の構造体",
+"ja": "無効化の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11144,7 +11144,7 @@
 },
 {
 "en": "Plate",
-"ja": "板金鎧",
+"ja": "皿",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -11410,7 +11410,7 @@
 },
 {
 "en": "Pylon S",
-"ja": "尖塔柱",
+"ja": "転送柱",
 "keep": true,
 "cat": "object",
 "max_bytes": 19
@@ -11660,7 +11660,7 @@
 },
 {
 "en": "Red Empire Pass",
-"ja": "赤の帝国の通行証",
+"ja": "帝国の赤い通行証",
 "keep": true,
 "cat": "special item"
 },
@@ -12103,8 +12103,8 @@
 },
 {
 "en": "Scales",
-"ja": "鱗",
-"keep": false,
+"ja": "天秤",
+"keep": true,
 "cat": "item",
 "max_bytes": 25
 },
@@ -12427,7 +12427,7 @@
 },
 {
 "en": "Shield of Succor",
-"ja": "救済の盾",
+"ja": "救援の盾",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -13434,7 +13434,7 @@
 },
 {
 "en": "Terror Construct",
-"ja": "恐怖の構造体",
+"ja": "恐怖の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -14290,7 +14290,7 @@
 },
 {
 "en": "Wispy Construct",
-"ja": "霞の構造体",
+"ja": "霞の人形",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
